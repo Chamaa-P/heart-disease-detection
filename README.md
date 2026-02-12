@@ -60,12 +60,10 @@ trial/
 ├── app.py                        # Gradio web application
 ├── requirements.txt              # Python dependencies
 ├── Project_Report.md            # Detailed project report
-├── presentation_script.txt       # Full presentation script
-├── presentation_script_short.txt # 1-2 minute presentation
-├── heart_disease_eda.png         # EDA visualizations (generated)
-├── model_evaluation.png          # Model comparison (generated)
-├── hyperparameter_tuning.png     # Tuning analysis (generated)
-└── heart_disease_model.joblib    # Trained model cache (generated)
+├── heart_disease_eda.png         # EDA visualizations 
+├── model_evaluation.png          # Model comparison 
+├── hyperparameter_tuning.png     # Tuning analysis 
+└── heart_disease_model.joblib    # Trained model cache 
 ```
 
 ## Key Features
@@ -94,6 +92,6 @@ trial/
 
 ## Author
 
-Patrick [Your Name]  
+Patrick Chamaa 
 ECE 1513: Introduction to Machine Learning  
 December 2025

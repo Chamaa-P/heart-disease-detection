@@ -1,0 +1,41 @@
+# Python Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Trained Models (large files)
+*.joblib
+*.pkl
+*.pickle
+
+# Node.js (not needed for Python project)
+node_modules/
+package-lock.json
+
+# IDE Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter Notebooks (if any)
+.ipynb_checkpoints/
+*.ipynb
+
+# Distribution / Packaging
+dist/
+build/
+*.egg-info/
